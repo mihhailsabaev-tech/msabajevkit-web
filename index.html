@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MSabajev KIT – msabajevkit.xyz</title>
+  <style>
+    :root { --ink: #1f2430; --muted: #5b6272; --accent: #2b6cb0; --bg: #f6f7f9; --card: #ffffff; --line: #e3e6eb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; }
+    header { background: var(--ink); color: #fff; padding: 48px 24px; }
+    header .wrap, main { max-width: 860px; margin: 0 auto; }
+    h1 { margin: 0 0 8px; font-size: 2rem; }
+    header p { margin: 0; color: #c9cfdb; }
+    main { padding: 32px 24px 48px; }
+    section { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px 24px; margin-bottom: 20px; }
+    h2 { margin-top: 0; font-size: 1.2rem; }
+    table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; }
+    code { background: #eef1f5; padding: 1px 6px; border-radius: 4px; font-size: .9em; }
+    a { color: var(--accent); }
+    footer { text-align: center; color: var(--muted); font-size: .9rem; padding-bottom: 32px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>msabajevkit.xyz</h1>
+      <p>Meiliserveri administreerimise praktiline töö · Mihhail Sabajev, JKITEs25 · Ida-Virumaa Kutsehariduskeskus</p>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Domeeni teenused</h2>
+      <table>
+        <tr><th>Teenus</th><th>Pakkuja</th><th>Selgitus</th></tr>
+        <tr><td>Domeen ja DNS</td><td>Porkbun</td><td>Domeen <code>msabajevkit.xyz</code> ja selle DNS-kirjed</td></tr>
+        <tr><td>E-post</td><td>Zoho Mail</td><td>Postkastid ja alias <code>info@msabajevkit.xyz</code></td></tr>
+        <tr><td>Veebileht</td><td>GitHub Pages</td><td>See leht, HTTPS-sertifikaat Let's Encryptilt</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Seadistatud DNS-kirjed</h2>
+      <table>
+        <tr><th>Tüüp</th><th>Nimi</th><th>Väärtus</th></tr>
+        <tr><td>A</td><td>@</td><td>GitHub Pages (185.199.108–111.153)</td></tr>
+        <tr><td>MX</td><td>@</td><td>mx.zoho.eu (10), mx2.zoho.eu (20), mx3.zoho.eu (50)</td></tr>
+        <tr><td>TXT (SPF)</td><td>@</td><td><code>v=spf1 include:zohomail.eu ~all</code></td></tr>
+        <tr><td>TXT (DKIM)</td><td>zmail._domainkey</td><td>Zoho Maili avalik võti</td></tr>
+        <tr><td>TXT (DMARC)</td><td>_dmarc</td><td><code>v=DMARC1; p=quarantine</code></td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Kontakt</h2>
+      <p>Kirjuta aadressile <a href="mailto:info@msabajevkit.xyz">info@msabajevkit.xyz</a>.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 Mihhail Sabajev · Õppeprojekt</footer>
+</body>
+</html>
